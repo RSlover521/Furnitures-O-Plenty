@@ -27,6 +27,7 @@
   <a href="https://www.curseforge.com/minecraft/mc-mods/furnitures-o-plenty">
     <img alt="CurseForge Downloads" src="https://img.shields.io/curseforge/dt/1363774?style=for-the-badge&color=orange&logo=curseforge&logoColor=orange">
   </a>
+</p>
 <p align="center">
   <img alt="Minecraft 1.20.1" src="https://img.shields.io/badge/Minecraft-1.20.1-62B47A?style=for-the-badge&logo=minecraft&logoColor=white">
   <img alt="Forge supported" src="https://img.shields.io/badge/Forge-Supported-F16436?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KICAKPGCGSMS9Gb3JnZSBhbnZpbCBpY29uIC0tPgogIDxnIGZpbGw9IiNGMTY0MzYiPgogICAgPCEtLSBBbnZpbCBib2R5IC0tPgogICAgPHJlY3QgeD0iMjUiIHk9IjM1IiB3aWR0aD0iNTAiIGhlaWdodD0iMjUiIHJ4PSIyIi8+CiAgICA8IS0tIEFudmlsIGhvcm4gLS0+CiAgICA8ZWxsaXBzZSBjeD0iNzUiIGN5PSI0MCIgcng9IjEyIiByeT0iMTAiLz4KICAgIDwhLS0gQW52aWwgYmFzZS9zdGFuZCAtLT4KICAgIDxyZWN0IHg9IjIwIiB5PSI2MCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjgiIHJ4PSIyIi8+CiAgICA8IS0tIFN0YW5kIGxlZ3MgLS0+CiAgICA8cmVjdCB4PSIyNSIgeT0iNjgiIHdpZHRoPSI2IiBoZWlnaHQ9IjEwIi8+CiAgICA8cmVjdCB4PSI2OSIgeT0iNjgiIHdpZHRoPSI2IiBoZWlnaHQ9IjEwIi8+CiAgPC9nPgojsvzwvc3ZnPg==">
@@ -39,9 +40,7 @@
 
 Furnitures O’ Plenty (FOP) expands your decorating possibilities by bringing together the best of **Biomes O’ Plenty** and **MrCrayfish’s Furniture Mod: Refurbished**. Enjoy furniture crafted from every unique Biomes O’ Plenty wood type—from maple to empyreal—all designed to blend seamlessly with Minecraft’s style.
 
-**FOP supports both Forge and Fabric on Minecraft 1.20.1.**
-
-Decorate your world, match your biomes, and make your builds truly feel like home!
+**FOP 1.2.1** fixes how items appear on FOP cutting boards on both Forge and Fabric for Minecraft 1.20.1.
 
 <p align="center">
   <img width="64" height="64" alt="Furnitures O' Plenty icon" src="https://github.com/user-attachments/assets/b3196382-e9dd-43ed-a0b0-6e3029e01536">
@@ -59,7 +58,7 @@ FOP combines the wood types from Biomes O’ Plenty with furniture from MrCrayfi
 
 | Minecraft | Mod loader | Loader version                 |
 |-----------|------------|--------------------------------|
-| 1.20.1    | Forge      | Forge FML 47.4.x or newer      |
+| 1.20.1    | Forge      | Forge 47.x (built with 47.4.0) |
 | 1.20.1    | Fabric     | Fabric Loader 0.16.10 or newer |
 
 ---
@@ -75,7 +74,7 @@ Furniture variants for all supported Biomes O’ Plenty wood types:
 - Storage cabinets and drawers
 - Lattice fences and lattice fence gates
 - Kitchen cabinetry, kitchen drawers, and kitchen sinks
-- Cutting boards, kitchen cabinets, and kitchen storage cabinets
+- Cutting boards and kitchen storage cabinets
 - Backpack shelves when MrCrayfish’s Backpacked is installed
 
 **Wood types:** Fir, Pine, Maple, Redwood, Mahogany, Jacaranda, Palm, Willow, Dead, Magic, Umbran, Hellbark, and Empyreal.
@@ -97,8 +96,8 @@ Backpacked shelf compatibility is available on both Forge and Fabric. Use the Ba
 ## 💾 Installation
 
 1. Install **Minecraft 1.20.1**.
-2. Install either **Forge 47+** or **Fabric Loader 0.16.10+**. Do not install both loaders in the same Minecraft instance.
-3. Download the FOP JAR marked for your loader from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furnitures-o-plenty), [Modrinth](https://modrinth.com/mod/furnitures-o-plenty), or [GitHub Releases](https://github.com/RSlover521/Furnitures-O-Plenty/releases).
+2. Choose **Forge 47.x** or **Fabric Loader 0.16.10+** for your Minecraft instance.
+3. Download the **FOP 1.2.1** JAR marked for your loader. [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furnitures-o-plenty) · [Modrinth](https://modrinth.com/mod/furnitures-o-plenty) · [GitHub Releases](https://github.com/RSlover521/Furnitures-O-Plenty/releases)
 4. Install the required dependencies listed below, selecting the same Minecraft version and loader as FOP.
 5. Place FOP and its dependencies in your instance’s `mods` folder, then launch Minecraft.
 
@@ -110,7 +109,7 @@ Backpacked shelf compatibility is available on both Forge and Fabric. Use the Ba
 | [Biomes O’ Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty)                              | 1.20.1, version 19.0.0.90+ | Install the matching Forge or Fabric build                                      |
 | [MrCrayfish’s Furniture Mod: Refurbished](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture) | 1.20.1, version 1.0.14+    | Install the matching Forge or Fabric build                                      |
 
-Biomes O’ Plenty and MrCrayfish's Refurbished Furniture may also require loader-specific supporting libraries such as TerraBlender, GlitchCore, and Framework. Follow the dependency list shown by the download platform for the exact BOP file you install.
+On Fabric, install Fabric API and use Architectury API 9.1.12 or newer. On both loaders, install Framework for Refurbished Furniture and the TerraBlender and GlitchCore versions listed for your Biomes O’ Plenty download.
 
 ### Optional Backpacked compatibility
 
@@ -162,13 +161,14 @@ Built loader JARs are written to:
 
 ## 🌟 Supported FOP versions
 
-⚠️ **NOTE: 1.0.0 - 1.1.0 ARE NO LONGER SUPPORTED. IF YOU WANT SUPPORT, UPGRADE YOUR FOP VERSION** ⚠️
+Support for FOP 1.0.0 through 1.1.0 has ended. Upgrade to 1.2.1 for the cutting board fix.
 
 | FOP version | Minecraft | Forge  | Fabric | Support status               |
 |-------------|-----------|--------|--------|------------------------------|
 | 1.1.1       | 1.20.1    | Yes    | No     | Supported legacy release     |
 | 1.1.2       | 1.20.1    | Yes    | No     | Supported legacy release     |
-| 1.2.0       | 1.20.1    | Yes    | Yes    | Current Multi-Loader Release |
+| 1.2.0       | 1.20.1    | Yes    | Yes    | Previous multi-loader release |
+| **1.2.1**   | 1.20.1    | Yes    | Yes    | **Current release**          |
 
 Please confirm your Minecraft version, mod loader, and FOP version before opening an issue.
 
